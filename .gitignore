@@ -1,0 +1,23 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor directories and files
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Chrome extension packaging
+*.crx
+*.pem
+*.zip
+
+# Node (if tooling is added later)
+node_modules/
+package-lock.json
+
+# Environment
+.env
+.env.local

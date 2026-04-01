@@ -1,0 +1,27 @@
+.x-video-download-button {
+  appearance: none;
+  border: 0;
+  border-radius: 999px;
+  background: #1d9bf0;
+  color: #ffffff;
+  cursor: pointer;
+  font: inherit;
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 1;
+  margin-left: 12px;
+  min-height: 32px;
+  padding: 8px 14px;
+  transition: background-color 140ms ease, opacity 140ms ease, transform 140ms ease;
+}
+
+.x-video-download-button:hover {
+  background: #1a8cd8;
+  transform: translateY(-1px);
+}
+
+.x-video-download-button:disabled {
+  cursor: wait;
+  opacity: 0.72;
+  transform: none;
+}
